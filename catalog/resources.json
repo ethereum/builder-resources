@@ -4561,5 +4561,27 @@
     ],
     "thumbnail_url": "https://github.com/aeonfun.png",
     "llmstext": "https://raw.githubusercontent.com/aeonfun/aeon/main/skills/sc-audit/SKILL.md"
+  },
+  {
+    "name": "Kestrova",
+    "description": "A hosted Slither scanner that coding agents call over MCP or HTTP to check Solidity source, or a deployed contract by address on Ethereum and EVM L2s using its verified source and following proxies, before deploying or interacting with it. The preview is free, full findings are paid per scan with x402 in USDC, and a free code-fingerprint check reports when a proxy's implementation has changed since an earlier check.",
+    "tags": [
+      "mcp-server",
+      "security",
+      "static-analysis",
+      "solidity"
+    ],
+    "subcategory_id": "mcp-servers",
+    "website": "https://kestrova.dev",
+    "repos": [
+      "https://github.com/som2026-commits/kestrova-solidity-security",
+      "https://github.com/kestrova/solidity-scan-action"
+    ],
+    "packages": [
+      "https://www.npmjs.com/package/kestrova-scan"
+    ],
+    "twitter": "https://x.com/kestrova",
+    "thumbnail_url": "https://kestrova.dev/assets/kestrova-512.png",
+    "llmstext": "https://kestrova.dev/llms.txt"
   }
 ]
