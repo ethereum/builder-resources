@@ -2196,10 +2196,10 @@
   {
     "name": "Wake",
     "description": "Wake is a Python framework for testing, fuzzing, and static analysis of Solidity projects. Builders reach for it when they want to write contract tests and fuzzing campaigns in Python and run analysis over the same codebase.",
-    "thumbnail_url": "https://github.com/Ackee-Blockchain.png",
+    "thumbnail_url": "https://raw.githubusercontent.com/ack3-ai/ack3-brand-assets/main/logo/ack3-icon-tile.png",
     "tags": ["testing", "fuzz-testing", "static-analysis", "solidity"],
     "subcategory_id": "contract-frameworks",
-    "repos": ["https://github.com/Ackee-Blockchain/wake"],
+    "repos": ["https://github.com/ack3-ai/wake"],
     "packages": ["https://pypi.org/project/eth-wake/"]
   },
   {
