@@ -2514,11 +2514,15 @@
     "crops_native": true
   },
   {
-    "name": "Covalent (GoldRush)",
-    "description": "Covalent, delivered as GoldRush, is a unified REST API for historical onchain data across many chains. Builders call it when an application needs normalized balances, transfers, and history without writing a chain-specific indexer.",
+    "name": "GoldRush",
+    "description": "GoldRush is a hosted data API for Ethereum and 100+ other chains that returns indexed balances, transactions, transfers, token holders and decoded event logs over REST, with real-time streams over WebSocket. Builders use it when an application needs normalized onchain history without running nodes or writing a chain-specific indexer.",
     "tags": ["api", "indexing", "multi-chain"],
     "subcategory_id": "indexing-data-apis",
-    "website": "https://www.covalenthq.com"
+    "website": "https://goldrush.dev",
+    "packages": ["https://www.npmjs.com/package/@covalenthq/client-sdk"],
+    "twitter": "https://x.com/goldrushdev",
+    "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/goldrush.png",
+    "llmstext": "https://goldrush.dev/docs/llms.txt"
   },
   {
     "name": "Moralis",
@@ -4561,5 +4565,15 @@
     ],
     "thumbnail_url": "https://github.com/aeonfun.png",
     "llmstext": "https://raw.githubusercontent.com/aeonfun/aeon/main/skills/sc-audit/SKILL.md"
+  },
+  {
+    "name": "GoldRush MCP Server",
+    "description": "GoldRush MCP Server exposes the GoldRush data API to AI agents and IDEs over the Model Context Protocol, with tools for wallet balances, transaction history, token holders, event logs and prices on Ethereum and 100+ other chains. It runs as a hosted endpoint or locally from npm, using a GoldRush API key.",
+    "tags": ["mcp-server", "api", "multi-chain"],
+    "subcategory_id": "mcp-servers",
+    "website": "https://goldrush.dev/docs/goldrush-mcp-server/",
+    "packages": ["https://www.npmjs.com/package/@covalenthq/goldrush-mcp-server"],
+    "twitter": "https://x.com/goldrushdev",
+    "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/goldrush.png"
   }
 ]
