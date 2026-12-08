@@ -4571,5 +4571,15 @@
     "twitter": "https://x.com/EagleVirtualHQ",
     "thumbnail_url": "https://eaglevirtual.com/brand/logo/png/icon-light/ev-icon-512.png",
     "llmstext": "https://eaglevirtual.com/llms.txt"
+  },
+  {
+    "name": "Serialized",
+    "description": "Serialized is a paid hosted API for onchain market data on Ethereum, other EVM chains such as Base, Arbitrum and OP Mainnet, and Solana. Builders of trading apps and wallets call its REST endpoints or WebSocket streams for token prices, candles, trades, holders and wallet profit and loss, and can request a Serialized Audit token security verdict with the same key. An API key needs an account with a payment card, which unlocks 100,000 free credits.",
+    "tags": ["api", "indexing", "real-time-data", "multi-chain"],
+    "subcategory_id": "indexing-data-apis",
+    "website": "https://serialized.xyz",
+    "twitter": "https://x.com/serialized_xyz",
+    "thumbnail_url": "https://serialized.xyz/assets/brand/serialized-icon.png",
+    "llmstext": "https://docs.serialized.xyz/llms.txt"
   }
 ]
