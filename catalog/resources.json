@@ -4561,5 +4561,15 @@
     ],
     "thumbnail_url": "https://github.com/aeonfun.png",
     "llmstext": "https://raw.githubusercontent.com/aeonfun/aeon/main/skills/sc-audit/SKILL.md"
+  },
+  {
+    "name": "Eagle Virtual USDT & USDC Blacklist Tracker",
+    "description": "Eagle Virtual is a hosted service that checks a wallet address against the onchain record of stablecoin freezes and seizures and against government sanctions lists. Builders call its REST API or remote MCP server to screen an address before a transfer, and both work without an API key within rate limits. Showing a result to users requires a credit line to Eagle Virtual.",
+    "tags": ["analytics", "api", "mcp-server", "multi-chain"],
+    "subcategory_id": "analytics-monitoring",
+    "website": "https://eaglevirtual.com",
+    "twitter": "https://x.com/EagleVirtualHQ",
+    "thumbnail_url": "https://eaglevirtual.com/brand/logo/png/icon-light/ev-icon-512.png",
+    "llmstext": "https://eaglevirtual.com/llms.txt"
   }
 ]
