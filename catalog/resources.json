@@ -4610,5 +4610,13 @@
     "twitter": "https://x.com/spectra_finance",
     "thumbnail_url": "https://mcp.spectra.finance/icon.png",
     "llmstext": "https://mcp.spectra.finance/llms.txt"
+  },
+  {
+    "name": "forge-test-mcp",
+    "description": "forge-test-mcp is a local MCP server that lets AI coding agents run Foundry's forge build and forge test and get back structured failure summaries with the decoded revert reason, the fuzz counterexample or the invariant call sequence. When the tests did not run, for example after a compile error, it returns an error instead of reporting zero failures. It is tested with forge 1.8.5 and 1.8.6 and marks build and test results from newer versions as untested.",
+    "tags": ["mcp-server", "foundry", "testing", "fuzz-testing", "test-automation"],
+    "subcategory_id": "mcp-servers",
+    "repos": ["https://github.com/vschernoff/forge-test-mcp"],
+    "packages": ["https://www.npmjs.com/package/forge-test-mcp"]
   }
 ]
