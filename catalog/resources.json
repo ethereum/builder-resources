@@ -4475,7 +4475,7 @@
     "repos": ["https://github.com/Veridise/AuditHub-Client", "https://github.com/Veridise/audithub-mcp", "https://github.com/Veridise/audithub-skills"],
     "packages": ["https://pypi.org/project/audithub-client/"],
     "twitter": "https://x.com/AuditHubDev",
-    "thumbnail_url": "https://audithub.dev/wp-content/uploads/2025/12/512%D1%85512.png"
+    "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/audithub.png"
   },
   {
     "name": "BlockRazor",
