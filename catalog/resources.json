@@ -4618,5 +4618,13 @@
     "subcategory_id": "mcp-servers",
     "repos": ["https://github.com/vschernoff/forge-test-mcp"],
     "packages": ["https://www.npmjs.com/package/forge-test-mcp"]
+  },
+  {
+    "name": "solidity-ai-kit",
+    "description": "solidity-ai-kit is a command line tool that sets up Claude Code, Codex or Cursor in a Foundry or Hardhat project with pinned MCP servers (solhint-mcp for linting, and forge-test-mcp for builds and tests in Foundry projects) and workflow rules that tell the agent to build, test and lint, fix what fails and report what is left. Its init command previews every change before writing, doctor checks that each server starts, and remove deletes the kit's server entries and rules. It is not an audit and does not make a contract secure.",
+    "tags": ["cli", "foundry", "hardhat", "developer-experience", "testing", "code-quality"],
+    "subcategory_id": "other-ai-resources",
+    "repos": ["https://github.com/vschernoff/solidity-ai-kit"],
+    "packages": ["https://www.npmjs.com/package/solidity-ai-kit"]
   }
 ]
