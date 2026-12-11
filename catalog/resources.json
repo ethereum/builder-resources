@@ -4643,5 +4643,15 @@
     "packages": ["https://www.npmjs.com/package/@covalenthq/goldrush-mcp-server"],
     "twitter": "https://x.com/goldrushdev",
     "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/goldrush.png"
+  },
+  {
+    "name": "Etherscan MCP",
+    "description": "Etherscan MCP is Etherscan's hosted, read-only MCP server that lets AI agents query balances, transactions, token transfers, verified contract source and ABIs, event logs and gas prices on Ethereum and other supported EVM networks. The main server takes an Etherscan API key, and access varies by tool, chain and API plan. A keyless server with fewer tools and its own rate limit is also available.",
+    "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/etherscan-mcp.png",
+    "website": "https://docs.etherscan.io/build-with-ai/mcp",
+    "twitter": "https://x.com/etherscan",
+    "llmstext": "https://docs.etherscan.io/llms.txt",
+    "tags": ["mcp-server", "block-explorer", "api", "multi-chain"],
+    "subcategory_id": "mcp-servers"
   }
 ]
