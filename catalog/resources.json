@@ -4626,5 +4626,18 @@
     "subcategory_id": "other-ai-resources",
     "repos": ["https://github.com/vschernoff/solidity-ai-kit"],
     "packages": ["https://www.npmjs.com/package/solidity-ai-kit"]
+  },
+  {
+    "name": "SolidRPC",
+    "description": "SolidRPC provides hosted JSON-RPC for Ethereum and EVM networks. Wallets can use a keyless Ethereum Mainnet endpoint. Applications can use an API key for historical state reads and transaction tracing on supported networks.",
+    "tags": [
+      "api",
+      "json-rpc",
+      "multi-chain"
+    ],
+    "subcategory_id": "rpc-node-infrastructure",
+    "website": "https://solidrpc.io",
+    "thumbnail_url": "https://solidrpc.io/favicon-512.png",
+    "llmstext": "https://solidrpc.io/llms.txt"
   }
 ]
