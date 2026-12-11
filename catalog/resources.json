@@ -2196,10 +2196,10 @@
   {
     "name": "Wake",
     "description": "Wake is a Python framework for testing, fuzzing, and static analysis of Solidity projects. Builders reach for it when they want to write contract tests and fuzzing campaigns in Python and run analysis over the same codebase.",
-    "thumbnail_url": "https://github.com/Ackee-Blockchain.png",
+    "thumbnail_url": "https://raw.githubusercontent.com/ack3-ai/ack3-brand-assets/main/logo/ack3-icon-tile.png",
     "tags": ["testing", "fuzz-testing", "static-analysis", "solidity"],
     "subcategory_id": "contract-frameworks",
-    "repos": ["https://github.com/Ackee-Blockchain/wake"],
+    "repos": ["https://github.com/ack3-ai/wake"],
     "packages": ["https://pypi.org/project/eth-wake/"]
   },
   {
@@ -4475,7 +4475,7 @@
     "repos": ["https://github.com/Veridise/AuditHub-Client", "https://github.com/Veridise/audithub-mcp", "https://github.com/Veridise/audithub-skills"],
     "packages": ["https://pypi.org/project/audithub-client/"],
     "twitter": "https://x.com/AuditHubDev",
-    "thumbnail_url": "https://audithub.dev/wp-content/uploads/2025/12/512%D1%85512.png"
+    "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/audithub.png"
   },
   {
     "name": "BlockRazor",
@@ -4561,6 +4561,71 @@
     ],
     "thumbnail_url": "https://github.com/aeonfun.png",
     "llmstext": "https://raw.githubusercontent.com/aeonfun/aeon/main/skills/sc-audit/SKILL.md"
+  },
+  {
+    "name": "Eagle Virtual USDT & USDC Blacklist Tracker",
+    "description": "Eagle Virtual is a hosted service that checks a wallet address against the onchain record of stablecoin freezes and seizures and against government sanctions lists. Builders call its REST API or remote MCP server to screen an address before a transfer, and both work without an API key within rate limits. Showing a result to users requires a credit line to Eagle Virtual.",
+    "tags": ["analytics", "api", "mcp-server", "multi-chain"],
+    "subcategory_id": "analytics-monitoring",
+    "website": "https://eaglevirtual.com",
+    "twitter": "https://x.com/EagleVirtualHQ",
+    "thumbnail_url": "https://eaglevirtual.com/brand/logo/png/icon-light/ev-icon-512.png",
+    "llmstext": "https://eaglevirtual.com/llms.txt"
+  },
+  {
+    "name": "Serialized",
+    "description": "Serialized is a paid hosted API for onchain market data on Ethereum, other EVM chains such as Base, Arbitrum and OP Mainnet, and Solana. Builders of trading apps and wallets call its REST endpoints or WebSocket streams for token prices, candles, trades, holders and wallet profit and loss, and can request a Serialized Audit token security verdict with the same key. An API key needs an account with a payment card, which unlocks 100,000 free credits.",
+    "tags": ["api", "indexing", "real-time-data", "multi-chain"],
+    "subcategory_id": "indexing-data-apis",
+    "website": "https://serialized.xyz",
+    "twitter": "https://x.com/serialized_xyz",
+    "thumbnail_url": "https://serialized.xyz/assets/brand/serialized-icon.png",
+    "llmstext": "https://docs.serialized.xyz/llms.txt"
+  },
+  {
+    "name": "solhint-mcp",
+    "description": "solhint-mcp is a local MCP server that lets AI coding agents run Solhint on a Solidity project with the project's own configuration. It lints a file, a project folder or a source string, applies Solhint's own fixes and explains Solhint's built-in rules. It warns when a missing plugin or an unknown rule makes a lint run incomplete.",
+    "tags": [
+      "mcp-server",
+      "solidity",
+      "code-quality",
+      "developer-experience"
+    ],
+    "subcategory_id": "mcp-servers",
+    "repos": [
+      "https://github.com/vschernoff/solhint-mcp"
+    ],
+    "packages": [
+      "https://www.npmjs.com/package/solhint-mcp"
+    ]
+  },
+  {
+    "name": "Spectra AI",
+    "description": "Spectra AI is the agent tooling for Spectra, a permissionless fixed-rate and yield-trading protocol whose Principal Tokens lock a fixed rate when held to maturity, deployed on 14 networks including Ethereum. Its hosted MCP server at https://mcp.spectra.finance/mcp needs no account or API key and serves ranked fixed-rate, pool and MetaVault yields, market detail and history, and wallet positions, while a second endpoint adds builders that return unsigned Principal Token trade and redeem transactions for the user to sign in their own wallet. A plugin for Claude Code, Codex and Cursor adds two skills for yield research and unsigned transactions, and the npm package runs the server locally with a spectra CLI.",
+    "tags": ["mcp-server", "agent-skills", "defi", "multi-chain"],
+    "subcategory_id": "mcp-servers",
+    "website": "https://mcp.spectra.finance/",
+    "repos": ["https://github.com/perspectivefi/spectra-ai"],
+    "packages": ["https://www.npmjs.com/package/@perspectivefi/spectra-mcp"],
+    "twitter": "https://x.com/spectra_finance",
+    "thumbnail_url": "https://mcp.spectra.finance/icon.png",
+    "llmstext": "https://mcp.spectra.finance/llms.txt"
+  },
+  {
+    "name": "forge-test-mcp",
+    "description": "forge-test-mcp is a local MCP server that lets AI coding agents run Foundry's forge build and forge test and get back structured failure summaries with the decoded revert reason, the fuzz counterexample or the invariant call sequence. When the tests did not run, for example after a compile error, it returns an error instead of reporting zero failures. It is tested with forge 1.8.5 and 1.8.6 and marks build and test results from newer versions as untested.",
+    "tags": ["mcp-server", "foundry", "testing", "fuzz-testing", "test-automation"],
+    "subcategory_id": "mcp-servers",
+    "repos": ["https://github.com/vschernoff/forge-test-mcp"],
+    "packages": ["https://www.npmjs.com/package/forge-test-mcp"]
+  },
+  {
+    "name": "solidity-ai-kit",
+    "description": "solidity-ai-kit is a command line tool that sets up Claude Code, Codex or Cursor in a Foundry or Hardhat project with pinned MCP servers (solhint-mcp for linting, and forge-test-mcp for builds and tests in Foundry projects) and workflow rules that tell the agent to build, test and lint, fix what fails and report what is left. Its init command previews every change before writing, doctor checks that each server starts, and remove deletes the kit's server entries and rules. It is not an audit and does not make a contract secure.",
+    "tags": ["cli", "foundry", "hardhat", "developer-experience", "testing", "code-quality"],
+    "subcategory_id": "other-ai-resources",
+    "repos": ["https://github.com/vschernoff/solidity-ai-kit"],
+    "packages": ["https://www.npmjs.com/package/solidity-ai-kit"]
   },
   {
     "name": "SolidRPC",
