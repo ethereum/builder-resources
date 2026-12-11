@@ -2515,7 +2515,7 @@
   },
   {
     "name": "GoldRush",
-    "description": "GoldRush is a data API for Ethereum and 100+ other chains that returns indexed balances, transactions, transfers, token holders and decoded event logs over REST, with real-time streams over WebSocket. Builders use it when an application needs normalized onchain history without running nodes or writing a chain-specific indexer.",
+    "description": "GoldRush is a data API for Ethereum and other supported chains that returns indexed balances, transactions, transfers, token holders and decoded event logs over REST. Builders use it when an application needs normalized onchain history without running nodes or writing a chain-specific indexer.",
     "tags": ["api", "indexing", "multi-chain"],
     "subcategory_id": "indexing-data-apis",
     "website": "https://goldrush.dev",
@@ -4636,7 +4636,7 @@
   },
   {
     "name": "GoldRush MCP Server",
-    "description": "GoldRush MCP Server exposes the GoldRush data API to AI agents and IDEs over the Model Context Protocol, with tools for wallet balances, transaction history, token holders, event logs and prices on Ethereum and 100+ other chains. It runs as a remote MCP endpoint or locally from npm, using a GoldRush API key.",
+    "description": "GoldRush MCP Server exposes the GoldRush data API to AI agents and IDEs over the Model Context Protocol, with tools for wallet balances, transaction history, token holders, event logs and prices on Ethereum and other supported chains. It runs as a remote MCP endpoint or locally from npm, using a GoldRush API key.",
     "tags": ["mcp-server", "api", "multi-chain"],
     "subcategory_id": "mcp-servers",
     "website": "https://goldrush.dev/docs/goldrush-mcp-server/",
