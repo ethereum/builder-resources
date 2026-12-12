@@ -4653,5 +4653,17 @@
     "llmstext": "https://docs.etherscan.io/llms.txt",
     "tags": ["mcp-server", "block-explorer", "api", "multi-chain"],
     "subcategory_id": "mcp-servers"
+  },
+  {
+    "name": "BlockVectra",
+    "description": "BlockVectra hosts JSON-RPC endpoints for Ethereum and other EVM chains and offers an MCP server for searching its docs. Its keyless Ethereum endpoint has a 1,000-block history window, a limit of 3 requests per second per IP and a batch limit of 10 calls. Log queries and traces require an API key.",
+    "thumbnail_url": "https://raw.githubusercontent.com/blockvectra/mcp/main/logo.png",
+    "website": "https://blockvectra.com",
+    "repos": ["https://github.com/blockvectra/mcp", "https://github.com/blockvectra/agent-quickstart"],
+    "packages": ["https://www.npmjs.com/package/@blockvectra/mcp"],
+    "twitter": "https://x.com/BlockVectra",
+    "llmstext": "https://docs.blockvectra.com/llms.txt",
+    "tags": ["json-rpc", "multi-chain", "mcp-server", "api"],
+    "subcategory_id": "rpc-node-infrastructure"
   }
 ]
