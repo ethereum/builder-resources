@@ -4689,6 +4689,17 @@
     "llmstext": "https://nuthatch-indexer.com/llms.txt"
   },
   {
+    "name": "Splits Smart Accounts",
+    "description": "Splits Smart Accounts are the open-source ERC-4337 multisig account contracts behind Splits, named Smart Vaults in the code, with m-of-n signers that can be passkeys or EOAs. Each signer can approve operations on several chains with one signature over a Merkle root, and the last signer sets gas subject to the gas-limit and priority-fee caps the earlier signers signed. Builders create accounts through the factory deployed on Ethereum and other EVM networks.",
+    "thumbnail_url": "https://github.com/0xSplits.png",
+    "website": "https://splits.org/docs/accounts/",
+    "repos": ["https://github.com/0xSplits/splits-contracts-monorepo"],
+    "twitter": "https://x.com/0xsplits",
+    "llmstext": "https://splits.org/docs/llms.txt",
+    "tags": ["account-abstraction", "wallet", "multi-chain", "modular-accounts", "solidity"],
+    "subcategory_id": "aa-tx-orchestration"
+  },
+  {
     "name": "oksolc",
     "description": "A Solidity compiler written in Zig, built for faster compilation while developing contracts. It targets byte-for-byte compatibility with solc 0.8.36 through 0.8.39 on the optimized via-IR Standard JSON path, with documented exceptions, and ships a command line tool, a libsolc-compatible C library and a Zig module. It can be set as the solc binary in foundry.toml for via-IR builds, and an opt-in persistent cache speeds up repeat builds.",
     "tags": ["compiler", "solidity", "cli", "foundry", "performance-optimization"],
