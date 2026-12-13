@@ -4687,5 +4687,16 @@
     "repos": ["https://github.com/nuthatch-org/nuthatch"],
     "thumbnail_url": "https://github.com/nuthatch-org.png",
     "llmstext": "https://nuthatch-indexer.com/llms.txt"
+  },
+  {
+    "name": "Splits Smart Accounts",
+    "description": "Splits Smart Accounts are the open-source ERC-4337 multisig account contracts behind Splits, named Smart Vaults in the code, with m-of-n signers that can be passkeys or EOAs. Each signer can approve operations on several chains with one signature over a Merkle root, and the last signer sets gas subject to the gas-limit and priority-fee caps the earlier signers signed. Builders create accounts through the factory deployed on Ethereum and other EVM networks.",
+    "thumbnail_url": "https://github.com/0xSplits.png",
+    "website": "https://splits.org/docs/accounts/",
+    "repos": ["https://github.com/0xSplits/splits-contracts-monorepo"],
+    "twitter": "https://x.com/0xsplits",
+    "llmstext": "https://splits.org/docs/llms.txt",
+    "tags": ["account-abstraction", "wallet", "multi-chain", "modular-accounts", "solidity"],
+    "subcategory_id": "aa-tx-orchestration"
   }
 ]
