@@ -4717,5 +4717,17 @@
     "twitter": "https://x.com/bitpont",
     "llmstext": "https://www.bitpont.com/llms.txt",
     "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/bitpont.svg"
+  },
+  {
+    "name": "Cambrian",
+    "description": "Cambrian is a hosted API for Ethereum, Base, Arbitrum and other chains that provides token prices, DEX pool metrics and DeFi lending data. Builders use it to compare liquidity and lending markets or track Morpho vaults and curators without running their own indexer. REST, the CLI and the MCP server accept a free-tier API key, and supported REST endpoints also accept per-request USDC payments over x402.",
+    "tags": ["api", "indexing", "analytics", "multi-chain", "defi", "cli", "mcp-server"],
+    "subcategory_id": "indexing-data-apis",
+    "website": "https://www.cambrian.org/",
+    "repos": ["https://github.com/cambriannetwork/cambrian-cli", "https://github.com/cambriannetwork/cambrian-api-mcp"],
+    "packages": ["https://www.npmjs.com/package/cambrian", "https://www.npmjs.com/package/cambrian-api-mcp"],
+    "twitter": "https://x.com/cambriannetwork",
+    "thumbnail_url": "https://github.com/cambriannetwork.png",
+    "llmstext": "https://docs.cambrian.org/llms.txt"
   }
 ]
