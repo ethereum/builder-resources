@@ -4690,11 +4690,11 @@
   },
   {
     "name": "oksolc",
-    "description": "A Solidity compiler written in Zig, built for faster compilation while developing contracts. It targets byte-for-byte compatible output with solc 0.8.36 on the optimized via-IR Standard JSON path, and ships a command line tool, a libsolc-compatible C library and a Zig module. It works as the solc binary in a Foundry project through foundry.toml, and compiles incrementally with a persistent per-project cache to keep rebuilds short.",
+    "description": "A Solidity compiler written in Zig, built for faster compilation while developing contracts. It targets byte-for-byte compatibility with solc 0.8.36 through 0.8.39 on the optimized via-IR Standard JSON path, with documented exceptions, and ships a command line tool, a libsolc-compatible C library and a Zig module. It can be set as the solc binary in foundry.toml for via-IR builds, and an opt-in persistent cache speeds up repeat builds.",
     "tags": ["compiler", "solidity", "cli", "foundry", "performance-optimization"],
     "subcategory_id": "smart-contract-libraries-utilities",
     "repos": ["https://github.com/okcontract/oksolc"],
     "twitter": "https://x.com/okcontract",
-    "thumbnail_url": "https://github.com/okcontract.png"
+    "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/oksolc.png"
   }
 ]
