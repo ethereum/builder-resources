@@ -4667,6 +4667,18 @@
     "subcategory_id": "rpc-node-infrastructure"
   },
   {
+    "name": "Splits CLI and MCP server",
+    "description": "Splits CLI is a command line tool and MCP server for operating Splits accounts, which are ERC-4337 multisig smart accounts on Ethereum and other supported EVM networks. Developers and AI agents can read accounts and balances, propose and sign transactions, and propose signer changes, which the account's signers approve at its threshold. It installs from npm as @splits/splits-cli, starts as an MCP server with the --mcp flag, and needs a Splits workspace.",
+    "thumbnail_url": "https://github.com/0xSplits.png",
+    "website": "https://splits.org/docs/introduction/agents/",
+    "repos": ["https://github.com/0xSplits/splits-cli"],
+    "packages": ["https://www.npmjs.com/package/@splits/splits-cli"],
+    "twitter": "https://x.com/0xsplits",
+    "llmstext": "https://splits.org/docs/llms.txt",
+    "tags": ["mcp-server", "cli", "wallet", "account-abstraction", "transaction-signing"],
+    "subcategory_id": "mcp-servers"
+  },
+  {
     "name": "nuthatch",
     "description": "nuthatch is a self-hosted indexer that turns an EVM contract's events into SQL tables on your own machine. It is a single binary that reads the contract's ABI, backfills from an RPC endpoint, follows the chain tip and serves SQL over HTTP and MCP, with no separate database to run. Builders reach for it when they want a contract's history queryable locally without writing handlers or depending on a hosted service.",
     "tags": ["indexing", "event-logging", "cli", "mcp-server", "multi-chain"],
