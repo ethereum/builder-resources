@@ -4690,7 +4690,7 @@
   },
   {
     "name": "Splits Smart Accounts",
-    "description": "Splits Smart Accounts are the open-source ERC-4337 multisig account contracts behind Splits, named Smart Vaults in the code, with m-of-n signers that can be passkeys or EOAs. Each signer can approve operations on several chains with one signature over a Merkle root, and the last signer sets gas within limits the earlier signers signed. Builders create accounts through the factory deployed on Ethereum and other EVM networks.",
+    "description": "Splits Smart Accounts are the open-source ERC-4337 multisig account contracts behind Splits, named Smart Vaults in the code, with m-of-n signers that can be passkeys or EOAs. Each signer can approve operations on several chains with one signature over a Merkle root, and the last signer sets gas subject to the gas-limit and priority-fee caps the earlier signers signed. Builders create accounts through the factory deployed on Ethereum and other EVM networks.",
     "thumbnail_url": "https://github.com/0xSplits.png",
     "website": "https://splits.org/docs/accounts/",
     "repos": ["https://github.com/0xSplits/splits-contracts-monorepo"],
