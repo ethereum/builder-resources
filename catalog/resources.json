@@ -2514,11 +2514,15 @@
     "crops_native": true
   },
   {
-    "name": "Covalent (GoldRush)",
-    "description": "Covalent, delivered as GoldRush, is a unified REST API for historical onchain data across many chains. Builders call it when an application needs normalized balances, transfers, and history without writing a chain-specific indexer.",
+    "name": "GoldRush",
+    "description": "GoldRush is a data API for Ethereum and other supported chains that returns indexed balances, transactions, transfers, token holders and decoded event logs over REST. Builders use it when an application needs normalized onchain history without running nodes or writing a chain-specific indexer.",
     "tags": ["api", "indexing", "multi-chain"],
     "subcategory_id": "indexing-data-apis",
-    "website": "https://www.covalenthq.com"
+    "website": "https://goldrush.dev",
+    "packages": ["https://www.npmjs.com/package/@covalenthq/client-sdk"],
+    "twitter": "https://x.com/goldrushdev",
+    "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/goldrush.png",
+    "llmstext": "https://goldrush.dev/docs/llms.txt"
   },
   {
     "name": "Moralis",
@@ -3178,7 +3182,8 @@
   },
   {
     "name": "EVMole",
-    "description": "EVMole extracts function selectors, arguments, and control flow from raw EVM bytecode, including contracts with no verified source. Builders point it at an unknown contract to work out what its functions take.",
+    "description": "EVMole extracts function selectors, arguments, state mutability, storage layouts, and control flow from EVM bytecode, and detects where proxies get their implementation address. Builders use it from Rust, JavaScript, Python, Go, or MCP to analyze contracts with no verified source.",
+    "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/evmole.svg",
     "tags": ["debugging-tools", "code-analysis", "abi-encoding"],
     "subcategory_id": "debugging-inspection",
     "repos": ["https://github.com/cdump/evmole"],
@@ -4269,10 +4274,12 @@
   },
   {
     "name": "Tatum",
-    "description": "Tatum is a TypeScript SDK over its hosted RPC and blockchain APIs, covering wallets, transactions, tokens, and notifications. Builders install it when one package should cover both chain access and wallet operations.",
+    "description": "Tatum runs hosted JSON-RPC and Beacon API endpoints for Ethereum mainnet, Sepolia, and Hoodi that answer without an API key at 5 requests per minute, enough for development and testing, while an API key raises the limit. It also publishes tatum-js, a TypeScript SDK over its RPC and blockchain APIs for wallets, transactions, tokens, and notifications.",
     "thumbnail_url": "https://github.com/tatumio.png",
-    "tags": ["sdk", "api", "wallet", "multi-chain"],
+    "tags": ["sdk", "api", "json-rpc", "wallet", "multi-chain"],
     "subcategory_id": "rpc-node-infrastructure",
+    "website": "https://tatum.io/chain/ethereum",
+    "llmstext": "https://docs.tatum.io/llms.txt",
     "repos": ["https://github.com/tatumio/tatum-js"],
     "packages": ["https://www.npmjs.com/package/@tatumio/tatum"]
   },
@@ -4628,13 +4635,117 @@
     "packages": ["https://www.npmjs.com/package/solidity-ai-kit"]
   },
   {
+    "name": "GoldRush MCP Server",
+    "description": "GoldRush MCP Server exposes the GoldRush data API to AI agents and IDEs over the Model Context Protocol, with tools for wallet balances, transaction history, token holders, event logs and prices on Ethereum and other supported chains. It runs as a remote MCP endpoint or locally from npm, using a GoldRush API key.",
+    "tags": ["mcp-server", "api", "multi-chain"],
+    "subcategory_id": "mcp-servers",
+    "website": "https://goldrush.dev/docs/goldrush-mcp-server/",
+    "packages": ["https://www.npmjs.com/package/@covalenthq/goldrush-mcp-server"],
+    "twitter": "https://x.com/goldrushdev",
+    "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/goldrush.png"
+  },
+  {
+    "name": "Etherscan MCP",
+    "description": "Etherscan MCP is Etherscan's hosted, read-only MCP server that lets AI agents query balances, transactions, token transfers, verified contract source and ABIs, event logs and gas prices on Ethereum and other supported EVM networks. The main server takes an Etherscan API key, and access varies by tool, chain and API plan. A keyless server with fewer tools and its own rate limit is also available.",
+    "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/etherscan-mcp.png",
+    "website": "https://docs.etherscan.io/build-with-ai/mcp",
+    "twitter": "https://x.com/etherscan",
+    "llmstext": "https://docs.etherscan.io/llms.txt",
+    "tags": ["mcp-server", "block-explorer", "api", "multi-chain"],
+    "subcategory_id": "mcp-servers"
+  },
+  {
+    "name": "BlockVectra",
+    "description": "BlockVectra hosts JSON-RPC endpoints for Ethereum and other EVM chains and offers an MCP server for searching its docs. Its keyless Ethereum endpoint has a 1,000-block history window, a limit of 3 requests per second per IP and a batch limit of 10 calls. Log queries and traces require an API key.",
+    "thumbnail_url": "https://raw.githubusercontent.com/blockvectra/mcp/main/logo.png",
+    "website": "https://blockvectra.com",
+    "repos": ["https://github.com/blockvectra/mcp", "https://github.com/blockvectra/agent-quickstart"],
+    "packages": ["https://www.npmjs.com/package/@blockvectra/mcp"],
+    "twitter": "https://x.com/BlockVectra",
+    "llmstext": "https://docs.blockvectra.com/llms.txt",
+    "tags": ["json-rpc", "multi-chain", "mcp-server", "api"],
+    "subcategory_id": "rpc-node-infrastructure"
+  },
+  {
+    "name": "Splits CLI and MCP server",
+    "description": "Splits CLI is a command line tool and MCP server for operating Splits accounts, which are ERC-4337 multisig smart accounts on Ethereum and other supported EVM networks. Developers and AI agents can read accounts and balances, propose and sign transactions, and propose signer changes, which the account's signers approve at its threshold. It installs from npm as @splits/splits-cli, starts as an MCP server with the --mcp flag, and needs a Splits workspace.",
+    "thumbnail_url": "https://github.com/0xSplits.png",
+    "website": "https://splits.org/docs/introduction/agents/",
+    "repos": ["https://github.com/0xSplits/splits-cli"],
+    "packages": ["https://www.npmjs.com/package/@splits/splits-cli"],
+    "twitter": "https://x.com/0xsplits",
+    "llmstext": "https://splits.org/docs/llms.txt",
+    "tags": ["mcp-server", "cli", "wallet", "account-abstraction", "transaction-signing"],
+    "subcategory_id": "mcp-servers"
+  },
+  {
+    "name": "nuthatch",
+    "description": "nuthatch is a self-hosted indexer that turns an EVM contract's events into SQL tables on your own machine. It is a single binary that reads the contract's ABI, backfills from an RPC endpoint, follows the chain tip and serves SQL over HTTP and MCP, with no separate database to run. Builders reach for it when they want a contract's history queryable locally without writing handlers or depending on a hosted service.",
+    "tags": ["indexing", "event-logging", "cli", "mcp-server", "multi-chain"],
+    "subcategory_id": "indexing-data-apis",
+    "website": "https://nuthatch-indexer.com",
+    "repos": ["https://github.com/nuthatch-org/nuthatch"],
+    "thumbnail_url": "https://github.com/nuthatch-org.png",
+    "llmstext": "https://nuthatch-indexer.com/llms.txt"
+  },
+  {
+    "name": "Splits Smart Accounts",
+    "description": "Splits Smart Accounts are the open-source ERC-4337 multisig account contracts behind Splits, named Smart Vaults in the code, with m-of-n signers that can be passkeys or EOAs. Each signer can approve operations on several chains with one signature over a Merkle root, and the last signer sets gas subject to the gas-limit and priority-fee caps the earlier signers signed. Builders create accounts through the factory deployed on Ethereum and other EVM networks.",
+    "thumbnail_url": "https://github.com/0xSplits.png",
+    "website": "https://splits.org/docs/accounts/",
+    "repos": ["https://github.com/0xSplits/splits-contracts-monorepo"],
+    "twitter": "https://x.com/0xsplits",
+    "llmstext": "https://splits.org/docs/llms.txt",
+    "tags": ["account-abstraction", "wallet", "multi-chain", "modular-accounts", "solidity"],
+    "subcategory_id": "aa-tx-orchestration"
+  },
+  {
+    "name": "oksolc",
+    "description": "A Solidity compiler written in Zig, built for faster compilation while developing contracts. It targets byte-for-byte compatibility with solc 0.8.36 through 0.8.39 on the optimized via-IR Standard JSON path, with documented exceptions, and ships a command line tool, a libsolc-compatible C library and a Zig module. It can be set as the solc binary in foundry.toml for via-IR builds, and an opt-in persistent cache speeds up repeat builds.",
+    "tags": ["compiler", "solidity", "cli", "foundry", "performance-optimization"],
+    "subcategory_id": "smart-contract-libraries-utilities",
+    "repos": ["https://github.com/okcontract/oksolc"],
+    "twitter": "https://x.com/okcontract",
+    "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/oksolc.png"
+  },
+  {
+    "name": "Bitpont Developer API & MCP",
+    "description": "Bitpont Developer API & MCP is a hosted REST API and MCP server, with a downloadable JavaScript client and local MCP server, for DeFi market data, swap and bridge quotes, and lending actions on Ethereum, Base and other supported networks. It returns unsigned transactions for the user's own wallet to sign, routed through protocols such as KyberSwap, deBridge and Aave. Market data and quotes work without a key under rate limits, and swaps and bridges prepared through it carry a Bitpont fee of up to 0.40%.",
+    "tags": ["api", "mcp-server", "defi", "dex-aggregator", "cross-chain"],
+    "subcategory_id": "payments-defi-integration",
+    "website": "https://www.bitpont.com/developers/",
+    "twitter": "https://x.com/bitpont",
+    "llmstext": "https://www.bitpont.com/llms.txt",
+    "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/bitpont.svg"
+  },
+  {
+    "name": "Cambrian",
+    "description": "Cambrian is a hosted API for Ethereum, Base, Arbitrum and other chains that provides token prices, DEX pool metrics and DeFi lending data. Builders use it to compare liquidity and lending markets or track Morpho vaults and curators without running their own indexer. REST, the CLI and the MCP server accept a free-tier API key, and supported REST endpoints also accept per-request USDC payments over x402.",
+    "tags": ["api", "indexing", "analytics", "multi-chain", "defi", "cli", "mcp-server"],
+    "subcategory_id": "indexing-data-apis",
+    "website": "https://www.cambrian.org/",
+    "repos": ["https://github.com/cambriannetwork/cambrian-cli", "https://github.com/cambriannetwork/cambrian-api-mcp"],
+    "packages": ["https://www.npmjs.com/package/cambrian", "https://www.npmjs.com/package/cambrian-api-mcp"],
+    "twitter": "https://x.com/cambriannetwork",
+    "thumbnail_url": "https://github.com/cambriannetwork.png",
+    "llmstext": "https://docs.cambrian.org/llms.txt"
+  },
+  {
+    "name": "Foundry Anvil Testcontainers",
+    "description": "A TypeScript Testcontainers module for Node.js that runs an isolated Foundry Anvil node in Docker and manages its lifecycle, with validated CLI flags, a pre-configured Viem test client, fluent chain-manipulation cheats, and Jest lifecycle hooks for integration and E2E testing.",
+    "tags": ["docker", "foundry", "testing", "test-automation", "continuous-integration"],
+    "subcategory_id": "fuzz-property-testing",
+    "website": "https://hellalabs.dev/foundryanvil-testcontainers-nodejs/",
+    "repos": ["https://github.com/hella-labs/foundryanvil-testcontainers-nodejs"],
+    "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/foundry-anvil-testcontainers.svg",
+    "twitter": "https://x.com/Hella_Web3",
+    "packages": ["https://www.npmjs.com/package/@hellaweb3/foundryanvil-testcontainers-nodejs"],
+    "llmstext": "https://hellalabs.dev/foundryanvil-testcontainers-nodejs/llms.txt"
+  },
+  {
     "name": "SolidRPC",
-    "description": "SolidRPC provides hosted JSON-RPC for Ethereum and EVM networks. Wallets can use a keyless Ethereum Mainnet endpoint. Applications can use an API key for historical state reads and transaction tracing on supported networks.",
-    "tags": [
-      "api",
-      "json-rpc",
-      "multi-chain"
-    ],
+    "description": "SolidRPC hosts JSON-RPC endpoints for Ethereum and other EVM networks. Its keyless Ethereum endpoint accepts one call per request and limits log queries to 25 blocks, or 2,000 with an address or topic filter. Batching and tracing require an API key.",
+    "tags": ["api", "json-rpc", "multi-chain"],
     "subcategory_id": "rpc-node-infrastructure",
     "website": "https://solidrpc.io",
     "thumbnail_url": "https://solidrpc.io/favicon-512.png",
