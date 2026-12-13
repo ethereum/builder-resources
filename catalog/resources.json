@@ -4665,5 +4665,16 @@
     "llmstext": "https://docs.blockvectra.com/llms.txt",
     "tags": ["json-rpc", "multi-chain", "mcp-server", "api"],
     "subcategory_id": "rpc-node-infrastructure"
+  },
+  {
+    "name": "SafeToCall",
+    "description": "SafeToCall is a hosted, read-only MCP server and HTTP API that an AI agent calls before it sends a transaction to a contract on Ethereum, Base, Arbitrum One, OP Mainnet, Polygon PoS or BNB Smart Chain. It reports recent proxy upgrades, queued timelock changes, who can change the contract and token sell and transfer-tax results, and answers no_flags_found, caution or stop together with a list of what it did not check. The MCP endpoint is free with no key, the HTTP API is paid per call over x402, and no_flags_found is not a safety guarantee or an audit.",
+    "website": "https://safetocall.xyz",
+    "repos": ["https://github.com/AvrahamAdvisory/safetocall-mcp"],
+    "packages": ["https://www.npmjs.com/package/safetocall", "https://pypi.org/project/langchain-safetocall/"],
+    "twitter": "https://x.com/SafeToCall",
+    "llmstext": "https://safetocall.xyz/llms.txt",
+    "tags": ["mcp-server", "security", "upgradeable-contracts", "multi-chain", "api"],
+    "subcategory_id": "mcp-servers"
   }
 ]
