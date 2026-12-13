@@ -4707,5 +4707,15 @@
     "repos": ["https://github.com/okcontract/oksolc"],
     "twitter": "https://x.com/okcontract",
     "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/oksolc.png"
+  },
+  {
+    "name": "Bitpont Developer API & MCP",
+    "description": "Bitpont Developer API & MCP is a hosted REST API and MCP server, with a downloadable JavaScript client and local MCP server, for DeFi market data, swap and bridge quotes, and lending actions on Ethereum, Base and other supported networks. It returns unsigned transactions for the user's own wallet to sign, routed through protocols such as KyberSwap, deBridge and Aave. Market data and quotes work without a key under rate limits, and swaps and bridges prepared through it carry a Bitpont fee of up to 0.40%.",
+    "tags": ["api", "mcp-server", "defi", "dex-aggregator", "cross-chain"],
+    "subcategory_id": "payments-defi-integration",
+    "website": "https://www.bitpont.com/developers/",
+    "twitter": "https://x.com/bitpont",
+    "llmstext": "https://www.bitpont.com/llms.txt",
+    "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/bitpont.svg"
   }
 ]
