@@ -4741,5 +4741,14 @@
     "twitter": "https://x.com/Hella_Web3",
     "packages": ["https://www.npmjs.com/package/@hellaweb3/foundryanvil-testcontainers-nodejs"],
     "llmstext": "https://hellalabs.dev/foundryanvil-testcontainers-nodejs/llms.txt"
+  },
+  {
+    "name": "SolidRPC",
+    "description": "SolidRPC hosts JSON-RPC endpoints for Ethereum and other EVM networks. Its keyless Ethereum endpoint accepts one call per request and limits log queries to 25 blocks, or 2,000 with an address or topic filter. Batching and tracing need an API key or the pay-per-request route, paid in USDC.",
+    "tags": ["api", "json-rpc", "multi-chain"],
+    "subcategory_id": "rpc-node-infrastructure",
+    "website": "https://solidrpc.io",
+    "thumbnail_url": "https://solidrpc.io/favicon-512.png",
+    "llmstext": "https://solidrpc.io/llms.txt"
   }
 ]
