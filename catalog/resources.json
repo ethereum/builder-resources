@@ -4717,7 +4717,7 @@
     "repos": ["https://github.com/cambriannetwork/cambrian-cli", "https://github.com/cambriannetwork/cambrian-api-mcp"],
     "packages": ["https://www.npmjs.com/package/cambrian", "https://www.npmjs.com/package/cambrian-api-mcp"],
     "twitter": "https://x.com/cambriannetwork",
-    "thumbnail_url": "https://www.cambrian.org/assets/Cambrian-Network-logo.jpg",
+    "thumbnail_url": "https://github.com/cambriannetwork.png",
     "llmstext": "https://docs.cambrian.org/llms.txt"
   }
 ]
