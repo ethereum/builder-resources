@@ -4667,8 +4667,126 @@
     "subcategory_id": "rpc-node-infrastructure"
   },
   {
+    "name": "Splits CLI and MCP server",
+    "description": "Splits CLI is a command line tool and MCP server for operating Splits accounts, which are ERC-4337 multisig smart accounts on Ethereum and other supported EVM networks. Developers and AI agents can read accounts and balances, propose and sign transactions, and propose signer changes, which the account's signers approve at its threshold. It installs from npm as @splits/splits-cli, starts as an MCP server with the --mcp flag, and needs a Splits workspace.",
+    "thumbnail_url": "https://github.com/0xSplits.png",
+    "website": "https://splits.org/docs/introduction/agents/",
+    "repos": ["https://github.com/0xSplits/splits-cli"],
+    "packages": ["https://www.npmjs.com/package/@splits/splits-cli"],
+    "twitter": "https://x.com/0xsplits",
+    "llmstext": "https://splits.org/docs/llms.txt",
+    "tags": ["mcp-server", "cli", "wallet", "account-abstraction", "transaction-signing"],
+    "subcategory_id": "mcp-servers"
+  },
+  {
+    "name": "nuthatch",
+    "description": "nuthatch is a self-hosted indexer that turns an EVM contract's events into SQL tables on your own machine. It is a single binary that reads the contract's ABI, backfills from an RPC endpoint, follows the chain tip and serves SQL over HTTP and MCP, with no separate database to run. Builders reach for it when they want a contract's history queryable locally without writing handlers or depending on a hosted service.",
+    "tags": ["indexing", "event-logging", "cli", "mcp-server", "multi-chain"],
+    "subcategory_id": "indexing-data-apis",
+    "website": "https://nuthatch-indexer.com",
+    "repos": ["https://github.com/nuthatch-org/nuthatch"],
+    "thumbnail_url": "https://github.com/nuthatch-org.png",
+    "llmstext": "https://nuthatch-indexer.com/llms.txt"
+  },
+  {
+    "name": "Splits Smart Accounts",
+    "description": "Splits Smart Accounts are the open-source ERC-4337 multisig account contracts behind Splits, named Smart Vaults in the code, with m-of-n signers that can be passkeys or EOAs. Each signer can approve operations on several chains with one signature over a Merkle root, and the last signer sets gas subject to the gas-limit and priority-fee caps the earlier signers signed. Builders create accounts through the factory deployed on Ethereum and other EVM networks.",
+    "thumbnail_url": "https://github.com/0xSplits.png",
+    "website": "https://splits.org/docs/accounts/",
+    "repos": ["https://github.com/0xSplits/splits-contracts-monorepo"],
+    "twitter": "https://x.com/0xsplits",
+    "llmstext": "https://splits.org/docs/llms.txt",
+    "tags": ["account-abstraction", "wallet", "multi-chain", "modular-accounts", "solidity"],
+    "subcategory_id": "aa-tx-orchestration"
+  },
+  {
+    "name": "oksolc",
+    "description": "A Solidity compiler written in Zig, built for faster compilation while developing contracts. It targets byte-for-byte compatibility with solc 0.8.36 through 0.8.39 on the optimized via-IR Standard JSON path, with documented exceptions, and ships a command line tool, a libsolc-compatible C library and a Zig module. It can be set as the solc binary in foundry.toml for via-IR builds, and an opt-in persistent cache speeds up repeat builds.",
+    "tags": ["compiler", "solidity", "cli", "foundry", "performance-optimization"],
+    "subcategory_id": "smart-contract-libraries-utilities",
+    "repos": ["https://github.com/okcontract/oksolc"],
+    "twitter": "https://x.com/okcontract",
+    "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/oksolc.png"
+  },
+  {
+    "name": "Bitpont Developer API & MCP",
+    "description": "Bitpont Developer API & MCP is a hosted REST API and MCP server, with a downloadable JavaScript client and local MCP server, for DeFi market data, swap and bridge quotes, and lending actions on Ethereum, Base and other supported networks. It returns unsigned transactions for the user's own wallet to sign, routed through protocols such as KyberSwap, deBridge and Aave. Market data and quotes work without a key under rate limits, and swaps and bridges prepared through it carry a Bitpont fee of up to 0.40%.",
+    "tags": ["api", "mcp-server", "defi", "dex-aggregator", "cross-chain"],
+    "subcategory_id": "payments-defi-integration",
+    "website": "https://www.bitpont.com/developers/",
+    "twitter": "https://x.com/bitpont",
+    "llmstext": "https://www.bitpont.com/llms.txt",
+    "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/bitpont.svg"
+  },
+  {
+    "name": "Cambrian",
+    "description": "Cambrian is a hosted API for Ethereum, Base, Arbitrum and other chains that provides token prices, DEX pool metrics and DeFi lending data. Builders use it to compare liquidity and lending markets or track Morpho vaults and curators without running their own indexer. REST, the CLI and the MCP server accept a free-tier API key, and supported REST endpoints also accept per-request USDC payments over x402.",
+    "tags": ["api", "indexing", "analytics", "multi-chain", "defi", "cli", "mcp-server"],
+    "subcategory_id": "indexing-data-apis",
+    "website": "https://www.cambrian.org/",
+    "repos": ["https://github.com/cambriannetwork/cambrian-cli", "https://github.com/cambriannetwork/cambrian-api-mcp"],
+    "packages": ["https://www.npmjs.com/package/cambrian", "https://www.npmjs.com/package/cambrian-api-mcp"],
+    "twitter": "https://x.com/cambriannetwork",
+    "thumbnail_url": "https://github.com/cambriannetwork.png",
+    "llmstext": "https://docs.cambrian.org/llms.txt"
+  },
+  {
+    "name": "Foundry Anvil Testcontainers",
+    "description": "A TypeScript Testcontainers module for Node.js that runs an isolated Foundry Anvil node in Docker and manages its lifecycle, with validated CLI flags, a pre-configured Viem test client, fluent chain-manipulation cheats, and Jest lifecycle hooks for integration and E2E testing.",
+    "tags": ["docker", "foundry", "testing", "test-automation", "continuous-integration"],
+    "subcategory_id": "fuzz-property-testing",
+    "website": "https://hellalabs.dev/foundryanvil-testcontainers-nodejs/",
+    "repos": ["https://github.com/hella-labs/foundryanvil-testcontainers-nodejs"],
+    "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/foundry-anvil-testcontainers.svg",
+    "twitter": "https://x.com/Hella_Web3",
+    "packages": ["https://www.npmjs.com/package/@hellaweb3/foundryanvil-testcontainers-nodejs"],
+    "llmstext": "https://hellalabs.dev/foundryanvil-testcontainers-nodejs/llms.txt"
+  },
+  {
+    "name": "SolidRPC",
+    "description": "SolidRPC hosts JSON-RPC endpoints for Ethereum and other EVM networks. Its keyless Ethereum endpoint accepts one call per request and limits log queries to 25 blocks, or 2,000 with an address or topic filter. Batching and tracing need an API key or the pay-per-request route, paid in USDC.",
+    "tags": ["api", "json-rpc", "multi-chain"],
+    "subcategory_id": "rpc-node-infrastructure",
+    "website": "https://solidrpc.io",
+    "thumbnail_url": "https://solidrpc.io/favicon-512.png",
+    "llmstext": "https://solidrpc.io/llms.txt"
+  },
+  {
+    "name": "Chainwall CLI",
+    "description": "A command line tool for Chainwall, a system of smart accounts and guarded Safes on Arbitrum One where each operation is checked onchain against approval policies that can include Lambdascript conditions. It deploys and configures a Chainwall instance, compiles and publishes policies, proposes, simulates and executes operations, and also deploys, inspects and prepares transactions for regular Safes without a Chainwall deployment. It ships with the chainwall-operations agent skill and a Lambdascript language server, and it is preview software that its maintainers describe as unaudited and not safe for production use.",
+    "tags": ["cli", "wallet", "security", "layer-2", "agent-skills"],
+    "subcategory_id": "aa-tx-orchestration",
+    "website": "https://chainwall.org",
+    "repos": ["https://github.com/okcontract/chainwall-cli-arbitrum"],
+    "twitter": "https://x.com/okcontract",
+    "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/chainwall.svg",
+    "llmstext": "https://chainwall.org/llms.txt"
+  },
+  {
+    "name": "Kestrova",
+    "description": "A hosted Slither scanner that coding agents call over MCP or HTTP to check Solidity source, or a deployed contract by address on Ethereum, Base, Arbitrum, OP Mainnet, Polygon and BNB Chain using its verified source and following proxies, before deploying or interacting with it. Source scans upload your files to Kestrova's server. The free preview gives severity counts and describes each High and Medium issue without its file or line, full findings are paid per scan with x402 in USDC on Base or Solana, and a free code-fingerprint check reports when a proxy's implementation has changed since an earlier check.",
+    "tags": [
+      "mcp-server",
+      "security",
+      "static-analysis",
+      "solidity"
+    ],
+    "subcategory_id": "mcp-servers",
+    "website": "https://kestrova.dev",
+    "repos": [
+      "https://github.com/som2026-commits/kestrova-solidity-security",
+      "https://github.com/kestrova/solidity-scan-action"
+    ],
+    "packages": [
+      "https://www.npmjs.com/package/kestrova-scan"
+    ],
+    "twitter": "https://x.com/kestrova",
+    "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/kestrova.png",
+    "llmstext": "https://kestrova.dev/llms.txt"
+  },
+  {
     "name": "SafeToCall",
-    "description": "SafeToCall is a hosted, read-only MCP server and HTTP API that an AI agent calls before it sends a transaction to a contract on Ethereum, Base, Arbitrum One, OP Mainnet, Polygon PoS or BNB Smart Chain. It reports recent proxy upgrades, queued timelock changes, who can change the contract and token sell and transfer-tax results, and answers no_flags_found, caution or stop together with a list of what it did not check. The MCP endpoint is free with no key, the HTTP API is paid per call over x402, and no_flags_found is not a safety guarantee or an audit.",
+    "description": "SafeToCall is a hosted, read-only MCP server and HTTP API that an AI agent calls before it sends a transaction to a contract on Ethereum, Base, Arbitrum One, OP Mainnet or other supported EVM networks. It reports recent proxy upgrades, queued timelock changes and who can change the contract, can also simulate token buys and sells where supported, and answers no_flags_found, caution or stop together with a list of what it did not check. The free, rate-limited MCP endpoint returns a condensed answer without an API key, full answers are available with an API key or by paying per call in USDC on Base through x402, and no_flags_found is not a safety guarantee or an audit.",
     "website": "https://safetocall.xyz",
     "repos": ["https://github.com/AvrahamAdvisory/safetocall-mcp"],
     "packages": ["https://www.npmjs.com/package/safetocall", "https://pypi.org/project/langchain-safetocall/"],
