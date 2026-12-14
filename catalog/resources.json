@@ -4783,5 +4783,24 @@
     "twitter": "https://x.com/kestrova",
     "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/kestrova.png",
     "llmstext": "https://kestrova.dev/llms.txt"
+  },
+  {
+    "name": "Swapper Finance",
+    "description": "Swapper Finance is a hosted deposit widget and API, embedded through the deposit-sdk npm package, that lets users fund an app on Ethereum or another supported network with a card, a transfer from an exchange or wallet to a deposit address, or a connected wallet, and delivers the token the app chose to its address. The widget works without sign-up, and an integrator ID adds webhooks and a dashboard. The service is closed source, each quote lists a Swapper fee next to bridge, relayer and card provider costs, and failed deposit-address transfers are refunded through Swapper support.",
+    "tags": [
+      "sdk",
+      "api",
+      "frontend",
+      "cross-chain",
+      "defi"
+    ],
+    "subcategory_id": "payments-defi-integration",
+    "website": "https://swapper.finance",
+    "packages": [
+      "https://www.npmjs.com/package/@swapper-finance/deposit-sdk"
+    ],
+    "twitter": "https://x.com/swapperfinance",
+    "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/swapper-finance.svg",
+    "llmstext": "https://docs.swapper.finance/llms.txt"
   }
 ]
