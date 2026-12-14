@@ -4783,5 +4783,16 @@
     "twitter": "https://x.com/kestrova",
     "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/kestrova.png",
     "llmstext": "https://kestrova.dev/llms.txt"
+  },
+  {
+    "name": "SafeToCall",
+    "description": "SafeToCall is a hosted, read-only MCP server and HTTP API that an AI agent calls before it sends a transaction to a contract on Ethereum, Base, Arbitrum One, OP Mainnet or other supported EVM networks. It reports recent proxy upgrades, queued timelock changes and who can change the contract, can also simulate token buys and sells where supported, and answers no_flags_found, caution or stop together with a list of what it did not check. The free, rate-limited MCP endpoint returns a condensed answer without an API key, full answers are available with an API key or by paying per call in USDC on Base through x402, and no_flags_found is not a safety guarantee or an audit.",
+    "website": "https://safetocall.xyz",
+    "repos": ["https://github.com/AvrahamAdvisory/safetocall-mcp"],
+    "packages": ["https://www.npmjs.com/package/safetocall", "https://pypi.org/project/langchain-safetocall/"],
+    "twitter": "https://x.com/SafeToCall",
+    "llmstext": "https://safetocall.xyz/llms.txt",
+    "tags": ["mcp-server", "security", "upgradeable-contracts", "multi-chain", "api"],
+    "subcategory_id": "mcp-servers"
   }
 ]
