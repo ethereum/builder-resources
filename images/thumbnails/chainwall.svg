@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Official artwork from https://chainwall.org/logo-wac1h3wh.svg on the dark backing of https://chainwall.org/chainwall.png. The backing preserves visibility in both themes. -->
+  <rect width="512" height="512" fill="#030617"/>
+  <svg xmlns="http://www.w3.org/2000/svg" x="96" y="96" width="320" height="320" viewBox="0 0 24 24" fill="none">
+    <rect x="2" y="3" width="20" height="5" fill="#ffffff" />
+    <rect x="2" y="10" width="9" height="5" fill="#ffffff" />
+    <rect x="13" y="10" width="9" height="5" fill="#ffffff" />
+    <rect x="2" y="17" width="20" height="5" fill="#ffffff" />
+  </svg>
+</svg>
