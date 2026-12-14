@@ -4785,6 +4785,17 @@
     "llmstext": "https://kestrova.dev/llms.txt"
   },
   {
+    "name": "SafeToCall",
+    "description": "SafeToCall is a hosted, read-only MCP server and HTTP API that an AI agent calls before it sends a transaction to a contract on Ethereum, Base, Arbitrum One, OP Mainnet or other supported EVM networks. It reports recent proxy upgrades, queued timelock changes and who can change the contract, can also simulate token buys and sells where supported, and answers no_flags_found, caution or stop together with a list of what it did not check. The free, rate-limited MCP endpoint returns a condensed answer without an API key, full answers are available with an API key or by paying per call in USDC on Base through x402, and no_flags_found is not a safety guarantee or an audit.",
+    "website": "https://safetocall.xyz",
+    "repos": ["https://github.com/AvrahamAdvisory/safetocall-mcp"],
+    "packages": ["https://www.npmjs.com/package/safetocall", "https://pypi.org/project/langchain-safetocall/"],
+    "twitter": "https://x.com/SafeToCall",
+    "llmstext": "https://safetocall.xyz/llms.txt",
+    "tags": ["mcp-server", "security", "upgradeable-contracts", "multi-chain", "api"],
+    "subcategory_id": "mcp-servers"
+  },
+  {
     "name": "Swapper Finance",
     "description": "Swapper Finance is a hosted deposit widget and API, embedded through the deposit-sdk npm package, that lets users fund an app on Ethereum or another supported network with a card, a transfer from an exchange or wallet to a deposit address, or a connected wallet, and delivers the token the app chose to its address. The widget works without sign-up, and an integrator ID adds webhooks and a dashboard. The service is closed source, crypto quotes list a Swapper fee next to bridge and relayer costs, and a deposit-address transfer that cannot be delivered is refunded to the refund address set through the API, or through Swapper support when none is set.",
     "tags": [
