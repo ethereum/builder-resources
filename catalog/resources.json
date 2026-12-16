@@ -357,11 +357,11 @@
     "subcategory_id": "standards-specifications"
   },
   {
-    "name": "Swiss-Knife.xyz",
-    "description": "Swiss-Knife aggregates all the useful EVM tools in one place to ease developer experience while they are debugging or building new stuff.",
-    "thumbnail_url": "https://storage.googleapis.com/op-atlas/1eba0c98-3ab5-4bce-b365-607e76aa8778.png",
-    "banner_url": "https://storage.googleapis.com/op-atlas/e07ffbf7-525f-4fd4-b5fd-bec83fd940eb.png",
-    "twitter": "https://x.com/swissknifexyz",
+    "name": "ETH.sh",
+    "description": "ETH.sh is a browser-based toolkit for Ethereum developers. Use it to inspect smart contracts, decode calldata, trace transactions, and read storage slots across EVM networks.",
+    "thumbnail_url": "https://eth.sh/logo.png",
+    "banner_url": "https://raw.githubusercontent.com/swiss-knife-xyz/swiss-knife/master/brand-assets/twitter-banner.png",
+    "twitter": "https://x.com/ethdotsh",
     "repos": ["https://github.com/swiss-knife-xyz/swiss-knife"],
     "tags": [
       "frontend",
@@ -371,7 +371,7 @@
       "contract-deployment",
       "nextjs"
     ],
-    "website": "https://swiss-knife.xyz/",
+    "website": "https://eth.sh/",
     "subcategory_id": "frontend-integration-tooling"
   },
   {
