@@ -4752,12 +4752,12 @@
     "llmstext": "https://solidrpc.io/llms.txt"
   },
   {
-    "name": "Chainwall CLI",
-    "description": "A command line tool for Chainwall, a system of smart accounts and guarded Safes on Arbitrum One where each operation is checked onchain against approval policies that can include Lambdascript conditions. It deploys and configures a Chainwall instance, compiles and publishes policies, proposes, simulates and executes operations, and also deploys, inspects and prepares transactions for regular Safes without a Chainwall deployment. It ships with the chainwall-operations agent skill and a Lambdascript language server, and it is preview software that its maintainers describe as unaudited and not safe for production use.",
-    "tags": ["cli", "wallet", "security", "layer-2", "agent-skills"],
+    "name": "Chainwall",
+    "description": "Chainwall is an integrated enforcement system for privileged onchain operations across treasuries, stablecoins, tokenized assets and vaults. Developers deploy their own instances through a smart contract factory, register users, program authorized actions and policies, import Safes, and configure timelocks for changes. Chainwall enforces actions and rules onchain at execution. It also includes a CLI and an agent skill.",
+    "tags": ["transaction-management", "modular-accounts", "security", "solidity", "governance"],
     "subcategory_id": "aa-tx-orchestration",
     "website": "https://chainwall.org",
-    "repos": ["https://github.com/okcontract/chainwall-cli-arbitrum"],
+    "repos": ["https://github.com/okcontract/chainwall"],
     "twitter": "https://x.com/okcontract",
     "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/chainwall.svg",
     "llmstext": "https://chainwall.org/llms.txt"
