@@ -4813,5 +4813,33 @@
     "twitter": "https://x.com/swapperfinance",
     "thumbnail_url": "https://raw.githubusercontent.com/ethereum/builder-resources/main/images/thumbnails/swapper-finance.svg",
     "llmstext": "https://docs.swapper.finance/llms.txt"
+  },
+  {
+    "name": "BlindPay",
+    "description": "BlindPay is a hosted REST API with SDKs and an MCP server for moving between stablecoins and bank accounts: it pays out stablecoins from wallets on Ethereum, Base, Arbitrum and other networks to bank rails such as ACH, wire, SEPA, Pix and SPEI, and turns bank transfers into stablecoins. Builders use it when an application needs to reach bank accounts, and can test the flow on testnets with a test stablecoin.",
+    "tags": [
+      "api",
+      "sdk",
+      "mcp-server"
+    ],
+    "subcategory_id": "payments-defi-integration",
+    "website": "https://blindpay.com",
+    "repos": [
+      "https://github.com/blindpaylabs/blindpay-node",
+      "https://github.com/blindpaylabs/blindpay-python",
+      "https://github.com/blindpaylabs/blindpay-go",
+      "https://github.com/blindpaylabs/blindpay-php",
+      "https://github.com/blindpaylabs/blindpay-rust",
+      "https://github.com/blindpaylabs/blindpay-swift",
+      "https://github.com/blindpaylabs/blindpay-mcp"
+    ],
+    "packages": [
+      "https://www.npmjs.com/package/@blindpay/node",
+      "https://www.npmjs.com/package/@blindpay/mcp",
+      "https://pypi.org/project/blindpay/"
+    ],
+    "twitter": "https://x.com/blindpay",
+    "thumbnail_url": "https://github.com/blindpaylabs.png",
+    "llmstext": "https://blindpay.com/docs/llms.txt"
   }
 ]
